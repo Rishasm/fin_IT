@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Информационный пузырь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="header">
+            <h1>Информационный пузырь</h1>
+            <p><p>Ваши лайки формируют персональную ленту. Попробуйте лайкнуть — и увидите, как сужается пузырь.</p></p>
+        </div>
+
+        <div class="controls">
+            <div class="bubble-status">
+                <div class="bubble-icon" id="bubbleIcon">🔵</div>
+                <div class="bubble-text">
+                    <div class="bubble-label">Ваш пузырь</div>
+                    <div class="bubble-value" id="bubblePercent">0%</div>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-value" id="likesCount">0</div>
+                    <div class="stat-label">лайков</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="mainTopic">-</div>
+                    <div class="stat-label">ваша тема</div>
+                </div>
+            </div>
+            <div class="actions">
+                <button id="breakBtn">🧨 Разрушить пузырь</button>
+                <button id="surpriseBtn">🎁 Сюрприз</button>
+            </div>
+        </div>
+
+        <div class="topic-filters">
+            <button class="filter-btn active" data-topic="all">Все</button>
+            <button class="filter-btn" data-topic="tech">Технологии</button>
+            <button class="filter-btn" data-topic="science">Наука</button>
+            <button class="filter-btn" data-topic="art">Искусство</button>
+            <button class="filter-btn" data-topic="sports">Спорт</button>
+            <button class="filter-btn" data-topic="politics">Политика</button>
+            <button class="filter-btn" data-topic="nature">Природа</button>
+        </div>
+
+        <div class="feed" id="feed"></div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
